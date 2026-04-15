@@ -1,12 +1,10 @@
-; installer.iss — Inno Setup script for Speech Bubble Editor v2
+; installer.iss — Inno Setup script for Speech Bubble Editor v3.1 (Windows x64)
 ; Download Inno Setup 6: https://jrsoftware.org/isdl.php
-; Build: run build_windows.bat  (calls ISCC automatically)
-;        or open this file in Inno Setup IDE and press Compile
 
 #define AppName      "Speech Bubble Editor"
-; AppVersion can be overridden from command line: ISCC /DAppVersion=2.1.11 installer.iss
+; AppVersion can be overridden from command line: ISCC /DAppVersion=3.1.0 installer.iss
 #ifndef AppVersion
-  #define AppVersion "2.1.10"
+  #define AppVersion "3.1.0"
 #endif
 #define AppPublisher "Long Weekend Labs"
 #define AppExeName   "SpeechBubbleEditor.exe"
