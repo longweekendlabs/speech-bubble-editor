@@ -46,8 +46,9 @@ class ContextToolbar(QWidget):
     def __init__(self, parent=None):
         super().__init__(parent)
         self.setObjectName("ContextToolbar")
+        self.setFixedHeight(38)
         self._build_ui()
-        self.setFixedHeight(0)   # collapsed until selection — avoids layout shift
+        self.setVisible(False)
 
     # ------------------------------------------------------------------
 
@@ -139,11 +140,11 @@ class ContextToolbar(QWidget):
 
     def show_for_bubble(self):
         self._chip.setText("Bubble selected")
-        self.setFixedHeight(38)
+        self.setVisible(True)
 
     def show_for_media(self):
         self._chip.setText("Layer selected")
-        self.setFixedHeight(38)
+        self.setVisible(True)
 
     def hide_toolbar(self):
-        self.setFixedHeight(0)
+        self.setVisible(False)

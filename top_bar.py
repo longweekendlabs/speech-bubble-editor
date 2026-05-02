@@ -24,19 +24,19 @@ from icons import (
 
 class TopBar(QWidget):
 
-    open_media_requested = pyqtSignal(str)
-    export_requested     = pyqtSignal()
-    undo_requested       = pyqtSignal()
-    redo_requested       = pyqtSignal()
-    about_requested      = pyqtSignal()
-    zoom_changed         = pyqtSignal(object)   # int (percent) or str ("fit-width"/"fit-window")
-    theme_change_requested = pyqtSignal(str)    # "dark" | "oled" | "blue"
+    open_media_requested  = pyqtSignal(str)
+    export_requested      = pyqtSignal()
+    undo_requested        = pyqtSignal()
+    redo_requested        = pyqtSignal()
+    about_requested       = pyqtSignal()
+    zoom_changed          = pyqtSignal(object)   # int (percent) or str ("fit-width"/"fit-window")
+    theme_change_requested = pyqtSignal(str)      # "dark" | "oled" | "slate"
 
-    _THEMES = ["dark", "oled", "blue"]
+    _THEMES     = ["dark", "oled", "slate"]
     _THEME_TIPS = {
-        "dark": "Theme: Dark — click for OLED Black",
-        "oled": "Theme: OLED Black — click for Blue Slate",
-        "blue": "Theme: Blue Slate — click for Dark",
+        "dark":  "Theme: Dark — click to switch to OLED",
+        "oled":  "Theme: OLED — click to switch to Slate",
+        "slate": "Theme: Slate — click to switch to Dark",
     }
 
     def __init__(self, parent=None):
@@ -292,6 +292,16 @@ class TopBar(QWidget):
         menu.exec(pos)
 
     # ------------------------------------------------------------------
+    # Theme cycling
+    # ------------------------------------------------------------------
+
+    def _cycle_theme(self):
+        idx = self._THEMES.index(self._current_theme)
+        self._current_theme = self._THEMES[(idx + 1) % len(self._THEMES)]
+        self.btn_theme.setToolTip(self._THEME_TIPS[self._current_theme])
+        self.theme_change_requested.emit(self._current_theme)
+
+    # ------------------------------------------------------------------
     # Open dialog
     # ------------------------------------------------------------------
 
@@ -307,12 +317,6 @@ class TopBar(QWidget):
     # ------------------------------------------------------------------
     # Public API
     # ------------------------------------------------------------------
-
-    def _cycle_theme(self):
-        idx = self._THEMES.index(self._current_theme)
-        self._current_theme = self._THEMES[(idx + 1) % len(self._THEMES)]
-        self.btn_theme.setToolTip(self._THEME_TIPS[self._current_theme])
-        self.theme_change_requested.emit(self._current_theme)
 
     def set_media_loaded(self, loaded: bool):
         self.btn_export.setEnabled(loaded)
