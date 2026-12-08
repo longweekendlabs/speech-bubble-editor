@@ -91,6 +91,7 @@ class AboutDialog(QDialog):
         license_text = (
             "Official release builds: Windows x64 and Linux x64.\n\n"
             "Built with: Python · PyQt6 · OpenCV · FFmpeg · Pillow\n"
+            "Free and open source · GPL-3.0\n"
             f"{__copyright__}"
         )
         lic_label = QLabel(license_text)

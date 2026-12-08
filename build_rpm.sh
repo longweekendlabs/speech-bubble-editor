@@ -82,7 +82,7 @@ Name:           ${APP_ID}
 Version:        ${VERSION}
 Release:        1%{?dist}
 Summary:        Add comic speech bubbles and captions to photos and video
-License:        MIT
+License:        GPL-3.0-only
 URL:            https://github.com/longweekendlabs/speech-bubble-editor
 BuildArch:      ${ARCH}
 Requires:       xdg-desktop-portal

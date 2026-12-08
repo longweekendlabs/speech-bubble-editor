@@ -3,7 +3,7 @@
 **Speech bubbles, comic pages, photo collages, layers, and video edits for desktop.**
 
 [![GitHub Release](https://img.shields.io/github/v/release/longweekendlabs/speech-bubble-editor?style=flat-square)](https://github.com/longweekendlabs/speech-bubble-editor/releases/latest)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x64%20%7C%20macOS%20Apple%20Silicon-lightgrey?style=flat-square)](https://longweekendlabs.github.io/speech-bubble-editor/)
 
 Drop a photo in, say something over it, and you are done. Speech Bubble Editor turns a picture into a comic panel, a meme, a collage, or a captioned video clip, with hand-drawn bubbles that actually look drawn. Everything runs on your own machine: no account, no upload, no subscription.
@@ -72,7 +72,7 @@ Windows x64, Linux x64, and Apple Silicon macOS builds are on the [**releases pa
 
 ## License
 
-MIT License. See [LICENSE](LICENSE). Free and open source: no licence key, no trial, no subscription.
+GNU General Public License v3.0. See [LICENSE](LICENSE). Free and open source: no licence key, no trial, no subscription. Speech Bubble Editor is built on PyQt6, which is GPL-licensed, so the app is GPL too.
 
 © 2026 Long Weekend Labs
 
