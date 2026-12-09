@@ -27,6 +27,7 @@ from version import __version__, __app_name__
 from constants import VIDEO_EXTENSIONS, IMAGE_EXTENSIONS, ALL_EXTENSIONS
 from file_dialogs import open_file
 from about_dialog import AboutDialog
+import lwl_support
 from shortcuts_dialog import ShortcutsDialog
 
 
@@ -98,6 +99,9 @@ class MainWindow(QMainWindow):
         vbox.addWidget(content, stretch=1)
 
         self.statusBar().showMessage("Ready")
+        lwl_support.configure(__app_name__, "#ff7a45")
+        self.support_heart = lwl_support.SupportHeart(self._on_about, self)
+        self.statusBar().addPermanentWidget(self.support_heart)
 
     def resizeEvent(self, event):
         super().resizeEvent(event)
