@@ -4,7 +4,7 @@
 
 [![GitHub Release](https://img.shields.io/github/v/release/longweekendlabs/speech-bubble-editor?style=flat-square)](https://github.com/longweekendlabs/speech-bubble-editor/releases/latest)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](LICENSE)
-[![Platforms](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x64%20%7C%20macOS%20Apple%20Silicon-lightgrey?style=flat-square)](https://longweekendlabs.github.io/speech-bubble-editor/)
+[![Platforms](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x64%20%7C%20macOS%20Apple%20Silicon-lightgrey?style=flat-square)](https://longweekendlabs.app/apps/speech-bubble-editor/)
 
 Drop a photo in, say something over it, and you are done. Speech Bubble Editor turns a picture into a comic panel, a meme, a collage, or a captioned video clip, with hand-drawn bubbles that actually look drawn. Everything runs on your own machine: no account, no upload, no subscription.
 
@@ -64,7 +64,7 @@ Full resolution image export. Undo and redo everywhere. Keyboard shortcuts for t
 
 ## Download
 
-Windows x64, Linux x64, and Apple Silicon macOS builds are on the [**releases page**](https://github.com/longweekendlabs/speech-bubble-editor/releases/latest): a Windows installer and portable zip, an AppImage, RPM, DEB, and tar.gz for Linux, and a DMG for macOS 15 or newer. The [download page](https://longweekendlabs.github.io/speech-bubble-editor/) picks the right one for you.
+Windows x64, Linux x64, and Apple Silicon macOS builds are on the [**releases page**](https://github.com/longweekendlabs/speech-bubble-editor/releases/latest): a Windows installer and portable zip, an AppImage, RPM, DEB, and tar.gz for Linux, and a DMG for macOS 15 or newer. The [app page](https://longweekendlabs.app/apps/speech-bubble-editor/) lists each download by platform.
 
 ## Feedback
 

@@ -77,8 +77,8 @@ class AboutDialog(QDialog):
 
         # ── Project links ────────────────────────────────────────────────
         links_label = QLabel(
-            '<a href="https://longweekendlabs.github.io/speech-bubble-editor/">'
-            'longweekendlabs.github.io/speech-bubble-editor</a><br>'
+            '<a href="https://longweekendlabs.app/apps/speech-bubble-editor/">'
+            'longweekendlabs.app/apps/speech-bubble-editor</a><br>'
             '<a href="https://github.com/longweekendlabs/speech-bubble-editor">'
             'github.com/longweekendlabs/speech-bubble-editor</a>'
         )
